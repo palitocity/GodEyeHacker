@@ -1,0 +1,1 @@
+export default function Page(){return <article className="mx-auto min-h-[60vh] max-w-3xl px-5 py-24"><h1 className="text-4xl font-semibold">Security Notice</h1><p className="mt-8 leading-8 text-zinc-400">Never send passwords, OTPs, private keys, seed phrases, PINs, recovery codes, or full card details. GodEyeHacker will never ask for them through this website.</p></article>}

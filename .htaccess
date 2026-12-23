@@ -1,0 +1,7 @@
+RewriteEngine On
+
+# Force HTTPS at Apache before cPanel proxies the request to the Node app.
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=308,L]
+

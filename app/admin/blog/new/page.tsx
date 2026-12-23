@@ -1,0 +1,1 @@
+import {db} from '@/lib/db';import {PostForm} from '@/components/admin/post-form';export const dynamic='force-dynamic';export default async function New(){const c=await db.blogCategory.findMany({orderBy:{name:'asc'}});return <div className="px-5 py-10"><h1 className="mx-auto mb-7 max-w-4xl text-3xl font-semibold">New intelligence report</h1><PostForm categories={c}/></div>}
